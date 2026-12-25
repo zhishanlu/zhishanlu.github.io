@@ -226,10 +226,6 @@ summary:hover .title { color: var(--nav); }
   summary { padding: 12pt 0; }
   details, footer { break-inside: avoid; }
 }
-.privacy { color: var(--quiet); font-size: .9rem; margin-top: 2.25rem; max-width: 43rem; }
-.privacy button { color: var(--text); padding: .5rem 0; text-decoration: underline; text-underline-offset: .25em; }
-.privacy button:disabled { text-decoration: none; cursor: default; }
-@media print { .privacy { display: none; } }
   </style>
 </head>
 <body id="top">
@@ -386,10 +382,6 @@ summary:hover .title { color: var(--nav); }
         <button class="copy" type="button" aria-label="Copy email address" title="Copy email address" hidden><svg aria-hidden="true"><use href="#copy"/></svg></button>
         <span class="message" role="status"></span>
       </div>
-      <div class="privacy">
-        <p>To measure site traffic, I keep a private log of IP addresses and visit times for six months using Cloudflare. No tracking cookies are used.</p>
-        <button type="button" id="visit-preference" hidden>Opt out of future visits</button>
-      </div>
       <div class="bottom">
         <small>© 2026 Zhishan Lu</small>
         <a href="#top">Back to top</a>
@@ -427,39 +419,10 @@ if (navigator.clipboard?.writeText) {
 (() => {
   if (location.origin !== "https://zhishanlu.github.io") return;
   const endpoint = "https://zhishanlu-visits.blue-disk-aa81.workers.dev/visit";
-  const privacyControl = document.getElementById("visit-preference");
-  const storageKey = "disable-visit-log";
-  let skipped = false;
   const signal = () => navigator.globalPrivacyControl === true || navigator.doNotTrack === "1";
 
-  function optedOut() {
-    try { return localStorage.getItem(storageKey) === "1"; }
-    catch { return skipped; }
-  }
-
-  function renderChoice() {
-    privacyControl.hidden = false;
-    privacyControl.disabled = signal();
-    privacyControl.textContent = signal() ? "Off in this browser" :
-      optedOut() ? "Allow future visit logging" : "Opt out of future visits";
-  }
-
-  privacyControl.addEventListener("click", () => {
-    skipped = !optedOut();
-    try {
-      if (skipped) localStorage.setItem(storageKey, "1");
-      else localStorage.removeItem(storageKey);
-    } catch {
-      privacyControl.textContent = "Preference could not be saved in this browser.";
-      return;
-    }
-    renderChoice();
-  });
-  renderChoice();
-
   function recordVisit() {
-    renderChoice();
-    if (signal() || optedOut() || document.prerendering) return;
+    if (signal() || document.prerendering) return;
     fetch(endpoint, {
       method: "POST", mode: "cors", credentials: "omit", referrerPolicy: "no-referrer",
       redirect: "error", cache: "no-store", keepalive: true
