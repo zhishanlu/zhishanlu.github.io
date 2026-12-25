@@ -6,13 +6,13 @@
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
-  <meta name="description" content="Zhishan (Leo) Lu studies mechanical engineering and mathematics at Dartmouth and Bard. His research focuses on ocean circulation beneath Antarctic ice shelves.">
+  <meta name="description" content="Zhishan (Leo) Lu studies engineering at Dartmouth College and mathematics at Bard College at Simon’s Rock. He develops a regional ocean model of the Totten Ice Shelf.">
   <title>Zhishan (Leo) Lu</title>
   <link rel="canonical" href="https://zhishanlu.github.io/">
   <meta property="og:url" content="https://zhishanlu.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Zhishan (Leo) Lu">
-  <meta property="og:description" content="Mechanical engineering, mathematics and ocean circulation beneath Antarctic ice shelves.">
+  <meta property="og:description" content="Engineering at Dartmouth College, mathematics at Bard College at Simon’s Rock and ocean modelling at the Totten Ice Shelf.">
   <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTMiIGZpbGw9IiMwMDAiLz4KICA8cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSI0IiBkPSJNNiAyNkMxNSAyNiAxNyAxOSAyNSAxOXMxMSA3IDE5IDdjNiAwIDEwLTQgMTQtNk02IDM2YzkgMCAxMS03IDE5LTdzMTEgNyAxOSA3YzYgMCAxMC00IDE0LTZNNiA0NmM5IDAgMTEtNyAxOS03czExIDcgMTkgN2M2IDAgMTAtNCAxNC02Ii8+Cjwvc3ZnPgo=" type="image/svg+xml">
   <style>
 * { box-sizing: border-box; }
@@ -69,7 +69,7 @@ button { border: none; padding: 0; background: transparent; }
 svg { width: 1.18rem; height: 1.18rem; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 .symbols { position: absolute; width: 0; height: 0; overflow: hidden; }
 .page { max-width: 62rem; width: 80%; margin-inline: auto; }
-header, nav, .actions, .action, .sources, .bottom, .contact-line, .mark { display: flex; align-items: center; }
+header, nav, .actions, .action, .bottom, .contact-line, .mark { display: flex; align-items: center; }
 header, .bottom { justify-content: space-between; }
 header { padding-top: clamp(1.75rem, 4vw, 3.45rem); }
 .mark { min-height: 44px; }
@@ -108,9 +108,9 @@ h1 em { font-weight: 400; color: var(--accent); letter-spacing: -.065em; }
 .action:hover { background: var(--button-hover); }
 .block { margin-top: clamp(5.25rem, 8.5vw, 7.8rem); }
 h2 { font-size: clamp(2.35rem, 3.65vw, 3.05rem); letter-spacing: -.046em; margin-bottom: 1.65rem; }
-details, .education-list li { border-top: 1px solid var(--line); }
-details:last-child, .education-list { border-bottom: 1px solid var(--line); }
-summary, .education-list li {
+details { border-top: 1px solid var(--line); }
+details:last-child { border-bottom: 1px solid var(--line); }
+summary {
   display: grid;
   grid-template-columns: 1fr auto 1.4rem;
   gap: 2.7rem;
@@ -133,11 +133,9 @@ summary:hover .toggle { color: var(--highlight); }
 summary:hover .title { color: var(--nav); }
 .description { padding: 0 0 2.15rem; font-size: 1.07rem; color: var(--text); max-width: 43rem; line-height: 1.7; }
 .description p + p { margin-top: .9rem; }
-.sources { gap: 1.6rem; font-size: 1rem; margin-top: 1.1rem; color: var(--ink); flex-wrap: wrap; }
-.sources a, #address { text-decoration: underline; text-underline-offset: .3em; text-decoration-thickness: 1px; text-decoration-color: var(--underline); }
-.sources a:hover, #address:hover { text-decoration-color: currentColor; }
-.education-list { padding: 0; }
-.education-list li { grid-template-columns: 1fr auto; }
+.description a { color: var(--ink); }
+.description a, #address { text-decoration: underline; text-underline-offset: .3em; text-decoration-thickness: 1px; text-decoration-color: var(--underline); }
+.description a:hover, #address:hover { text-decoration-color: currentColor; }
 .contact-line { position: relative; flex-wrap: wrap; gap: .5rem; }
 #address { font-size: clamp(1.1rem, 2.1vw, 1.55rem); letter-spacing: -.025em; overflow-wrap: anywhere; }
 .copy { color: var(--text); width: 2.75rem; height: 2.75rem; }
@@ -148,7 +146,7 @@ summary:hover .title { color: var(--nav); }
 @media (max-width: 940px) {
   .page { width: 86%; }
   h1 { font-size: clamp(3.55rem, 10.4vw, 5.15rem); }
-  summary, .education-list li { gap: 1.75rem; }
+  summary { gap: 1.75rem; }
 }
 @media (max-width: 660px) {
   .page { width: 88%; }
@@ -163,12 +161,11 @@ summary:hover .title { color: var(--nav); }
   .action { font-size: .92rem; padding: .75rem 1.1rem; gap: .45rem; min-height: 2.85rem; }
   .block { margin-top: 4.7rem; }
   h2 { margin-bottom: 1.25rem; }
-  summary, .education-list li {
+  summary {
     grid-template-columns: 1fr 1.35rem;
     gap: .16rem 1.3rem;
     padding: 1.35rem 0;
   }
-  .education-list li { grid-template-columns: 1fr; }
   .study { gap: .42rem; }
   .place { font-size: 1rem; }
   .dates { grid-row: 2; font-size: .88rem; }
@@ -180,7 +177,7 @@ summary:hover .title { color: var(--nav); }
 @media (max-width: 370px) {
   .action { padding: .7rem .85rem; font-size: .875rem; }
   .actions { gap: .5rem; }
-  nav { gap: .9rem; }
+  nav { gap: clamp(.5rem, 3vw, .9rem); }
   nav a { font-size: .88rem; }
   #address { font-size: 1rem; }
 }
@@ -196,8 +193,8 @@ summary:hover .title { color: var(--nav); }
   h2 { font-size: 24pt; margin-bottom: 12pt; }
   .block, #about { margin-top: 22pt; padding-top: 0; }
   header, .actions, .copy, .bottom, .toggle, .message { display: none; }
-  summary, .education-list li { padding: 12pt 0; }
-  details, li, footer { break-inside: avoid; }
+  summary { padding: 12pt 0; }
+  details, footer { break-inside: avoid; }
 }
   </style>
 </head>
@@ -220,7 +217,7 @@ summary:hover .title { color: var(--nav); }
     <header>
       <a class="mark" href="#top" aria-label="Leo Lu, back to top"><svg aria-hidden="true" viewBox="0 0 56 36"><use href="#waves"/></svg></a>
       <nav aria-label="Main">
-        <a href="#research">Research</a>
+        <a href="#research">Experience</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -228,87 +225,129 @@ summary:hover .title { color: var(--nav); }
     <main>
       <section id="about" aria-labelledby="name">
         <h1 id="name">Zhishan <em>(Leo)</em> Lu</h1>
-        <p class="intro">I study mechanical engineering at <strong>Dartmouth College</strong> and mathematics at <strong>Bard College at Simon’s Rock</strong>. My research focuses on how ocean currents carry heat beneath Antarctic ice shelves.</p>
+        <p class="intro">I study engineering at <strong>Dartmouth College</strong> and mathematics at <strong>Bard College at Simon’s Rock</strong>. I’m developing a regional ocean model of East Antarctica’s Totten Ice Shelf.</p>
         <div class="actions">
           <a class="action" href="mailto:zhishan.lu.ug@dartmouth.edu"><svg aria-hidden="true"><use href="#mail"/></svg>Email me</a>
         </div>
       </section>
 
       <section id="research" class="block" aria-labelledby="research-title">
-        <h2 id="research-title">Research</h2>
+        <h2 id="research-title">Research and teaching</h2>
         <details>
           <summary>
             <span class="study">
-              <span class="title">Ocean circulation beneath the Totten Ice Shelf</span>
-              <span class="place">Dartmouth College</span>
+              <span class="title">Ocean modelling at the Totten Ice Shelf</span>
+              <span class="place">Research Assistant · Thayer School of Engineering, Dartmouth College</span>
             </span>
-            <span class="dates">2026 – Present</span>
+            <span class="dates">February 2026 – Present</span>
             <span class="toggle" aria-hidden="true"></span>
           </summary>
           <div class="description">
-            <p>Off East Antarctica, relatively warm water reaches the underside of the Totten Ice Shelf through troughs less than 10 km wide. I’m building a regional ocean model with MITgcm to trace those pathways and see how the amount of heat reaching the ice changes with the seasons.</p>
-            <p>I compare the simulations with shipboard measurements and satellite observations. I work with Prof. Yoshihiro Nakayama at Dartmouth and collaborated with Dr Felicity McCormack during my exchange at Monash.</p>
-            <p>I presented this work in a lightning talk and a poster at the ACCESS COSIMA &amp; Cryosphere Community Workshop in Hobart in November 2026.</p>
-            <div class="sources">
-              <a href="https://forum.access-hive.org.au/t/zhishan-lu-development-of-downscaled-totten-ice-shelf-regional-simulation/7248">Workshop abstract</a>
-              <a href="https://arcsaef.com/profile/leo-lu/">SAEF profile</a>
-            </div>
+            <p>Under Prof. Yoshihiro Nakayama’s supervision, I use the MIT General Circulation Model (MITgcm) to investigate how modified Circumpolar Deep Water enters the cavity beneath the Totten Ice Shelf through a seafloor trough less than 10 km wide.</p>
+            <p>I use MATLAB to compare simulated ocean properties with shipboard conductivity, temperature and depth (CTD) measurements and satellite-derived data. I also analyse how ocean circulation and heat transport vary with the seasons.</p>
+            <p>During my exchange at Monash University, I collaborated with Dr Felicity McCormack at Securing Antarctica’s Environmental Future (SAEF).</p>
+            <p>In November 2026, I presented <a href="https://forum.access-hive.org.au/t/zhishan-lu-development-of-downscaled-totten-ice-shelf-regional-simulation/7248">Development of downscaled Totten Ice Shelf Regional Simulation</a> as a lightning talk and a poster at the ACCESS COSIMA &amp; Cryosphere Community Workshop in Hobart, Australia.</p>
           </div>
         </details>
         <details>
           <summary>
             <span class="study">
-              <span class="title">Supersonic jets striking inclined surfaces</span>
-              <span class="place">Monash University</span>
+              <span class="title">Supersonic jet impingement on inclined surfaces</span>
+              <span class="place">Research Intern · Monash University</span>
             </span>
-            <span class="dates">2025</span>
+            <span class="dates">May – September 2025</span>
             <span class="toggle" aria-hidden="true"></span>
           </summary>
           <div class="description">
-            <p>What happens to the shock waves in a supersonic jet when it hits a surface at an angle? In Prof. Daniel Edgington-Mitchell’s Shock Lab, I used high-speed schlieren imaging to make changes in air density visible.</p>
-            <p>To identify recurring patterns in the flow, I analysed the image sequences with spectral proper orthogonal decomposition in MATLAB on Monash’s M3 supercomputer.</p>
+            <p>I studied supersonic jets striking inclined surfaces under Prof. Daniel Edgington-Mitchell in the Shock Lab at Monash’s Laboratory for Turbulence Research in Aerospace and Combustion (LTRAC).</p>
+            <p>I used high-speed schlieren imaging to visualise shock structures and investigate flow dynamics. To identify dominant coherent flow structures, I applied spectral proper orthogonal decomposition (SPOD) in MATLAB on Monash’s M3 MASSIVE supercomputer.</p>
           </div>
         </details>
         <details>
           <summary>
             <span class="study">
-              <span class="title">Electromagnetic propulsion</span>
-              <span class="place">National Taiwan University</span>
+              <span class="title">Feasibility of a propellant-free solenoid thruster</span>
+              <span class="place">Summer Research Intern · National Taiwan University</span>
             </span>
-            <span class="dates">2024</span>
+            <span class="dates">June – August 2024</span>
             <span class="toggle" aria-hidden="true"></span>
           </summary>
           <div class="description">
-            <p>In Prof. Kuo-Long Pan’s Fluid Physics Lab, I investigated whether a proposed solenoid thruster could generate thrust by interacting with Earth’s magnetic field.</p>
-            <p>I calculated magnetic forces in MATLAB, simulated motion in Simulink and ran experiments with LabVIEW and impedance analysers.</p>
+            <p>In Prof. Kuo-Long Pan’s Fluid Physics Lab, I investigated the feasibility of a proposed electromagnetic solenoid thruster that would interact with Earth’s magnetic field.</p>
+            <p>I calculated magnetic forces in MATLAB and simulated the thruster’s velocity and displacement in Simulink. I designed and ran experiments using NI LabVIEW and impedance analysers, then analysed the measurements in Python and Excel.</p>
+          </div>
+        </details>
+        <details>
+          <summary>
+            <span class="study">
+              <span class="title">Linear algebra and vector calculus</span>
+              <span class="place">Mathematics Tutor · Bard College at Simon’s Rock</span>
+            </span>
+            <span class="dates">January – December 2024</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="description">
+            <p>I tutored Linear Algebra in spring 2024 and Vector Calculus in fall 2024. I led weekly review sessions to help students with assignments and exam preparation, and worked with faculty to develop exam review materials.</p>
           </div>
         </details>
       </section>
       <section id="education" class="block" aria-labelledby="education-title">
         <h2 id="education-title">Education</h2>
-        <ul class="education-list">
-          <li>
-            <div class="study">
-              <h3 class="title">Dartmouth College</h3>
-              <p class="place">Bachelor of Engineering · Thermofluids and Computational Modelling</p>
-            </div>
-            <span class="dates">Expected 2028</span>
-          </li>
-          <li>
-            <div class="study">
-              <h3 class="title">Bard College at Simon’s Rock</h3>
-              <p class="place">Bachelor of Arts in Mathematics</p>
-            </div>
-            <span class="dates">Expected 2028</span>
-          </li>
-          <li>
-            <div class="study">
-              <h3 class="title">Monash University</h3>
-              <p class="place">Semester abroad in Melbourne, Australia</p>
-            </div>
-            <span class="dates">2026</span>
-          </li>
-        </ul>
+        <details>
+          <summary>
+            <span class="study">
+              <span class="title">Dartmouth College</span>
+              <span class="place">Bachelor of Engineering · Thermofluids and Computational Modelling</span>
+            </span>
+            <span class="dates">Expected June 2028</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="description">
+            <p>I began studying at Dartmouth in September 2025 as part of a five-year dual-degree programme with Bard College at Simon’s Rock.</p>
+            <p>My coursework includes Intermediate Fluid Mechanics, Geophysical Fluid Dynamics and Engineering Simulation for Mechanical Design and Analysis.</p>
+            <p>In winter 2026, Prof. Yoshihiro Nakayama awarded me a Citation for Meritorious Performance in ENGS 152, Geophysical Fluid Dynamics.</p>
+          </div>
+        </details>
+        <details>
+          <summary>
+            <span class="study">
+              <span class="title">Bard College at Simon’s Rock</span>
+              <span class="place">Bachelor of Arts in Mathematics</span>
+            </span>
+            <span class="dates">Expected June 2028</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="description">
+            <p>I began at Simon’s Rock in August 2023 and earned an AA with distinction in May 2025. My coursework includes Ordinary Differential Equations, Complex Analysis, Group Theory and Classical Mechanics.</p>
+            <p>I made the Dean’s List in fall 2023, spring 2024, fall 2024 and spring 2025. I also placed first in the Simon’s Rock Hackathon in November 2023.</p>
+          </div>
+        </details>
+        <details>
+          <summary>
+            <span class="study">
+              <span class="title">Monash University</span>
+              <span class="place">Semester abroad · Melbourne, Australia</span>
+            </span>
+            <span class="dates">August – December 2026</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="description">
+            <p>I studied Numerical Methods for Partial Differential Equations, Aerospace Propulsion and Antarctica in the Earth System during my exchange semester.</p>
+          </div>
+        </details>
+        <details>
+          <summary>
+            <span class="study">
+              <span class="title">Knox Grammar School</span>
+              <span class="place">Sydney, Australia</span>
+            </span>
+            <span class="dates">October 2020 – December 2022</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="description">
+            <p>Alongside full-time secondary school, I independently completed four International A-Levels in two years. I studied Mathematics, Further Mathematics, Physics and Economics at A-Level and Computer Science at AS Level. I entered university after Year 10.</p>
+          </div>
+        </details>
       </section>
     </main>
     <footer id="contact" class="block" aria-labelledby="contact-title">
