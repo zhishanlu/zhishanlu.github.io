@@ -91,7 +91,7 @@ h1 em { font-weight: 400; color: var(--accent); letter-spacing: -.065em; }
   text-wrap: balance;
 }
 .intro strong { color: var(--emphasis); font-weight: 400; }
-.actions { margin-top: 2.25rem; }
+.actions { margin-top: 2.25rem; gap: .9rem; flex-wrap: wrap; }
 .action {
   font-size: .965rem;
   line-height: 1;
@@ -106,6 +106,8 @@ h1 em { font-weight: 400; color: var(--accent); letter-spacing: -.065em; }
   color: var(--paper);
 }
 .action:hover { background: var(--button-hover); }
+.action.linkedin { color: var(--ink); background: transparent; border: 1px solid var(--underline); }
+.action.linkedin:hover { border-color: var(--ink); background: var(--line); }
 .block { margin-top: clamp(5.25rem, 8.5vw, 7.8rem); }
 h2 { font-size: clamp(2.35rem, 3.65vw, 3.05rem); letter-spacing: -.046em; margin-bottom: 1.65rem; }
 details { border-top: 1px solid var(--line); }
@@ -157,7 +159,7 @@ summary:hover .title { color: var(--nav); }
   #about { padding-top: clamp(3.7rem, 14vw, 5.3rem); }
   h1 { font-size: clamp(2.4rem, 13vw, 4.7rem); }
   .intro { text-wrap: pretty; margin-top: 1.35rem; font-size: 1.08rem; line-height: 1.58; max-width: 30em; }
-  .actions { margin-top: 1.8rem; gap: .7rem; flex-wrap: wrap; }
+  .actions { margin-top: 1.8rem; gap: .7rem; }
   .action { font-size: .92rem; padding: .75rem 1.1rem; gap: .45rem; min-height: 2.85rem; }
   .block { margin-top: 4.7rem; }
   h2 { margin-bottom: 1.25rem; }
@@ -208,6 +210,13 @@ summary:hover .title { color: var(--nav); }
       <rect x="2.3" y="4.8" width="19.4" height="14.4" rx="2.1"/>
       <path d="m3.05 6.1 7.85 6.2a1.8 1.8 0 0 0 2.2 0l7.85-6.2"/>
     </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <rect x="2" y="2" width="20" height="20" rx="3"/>
+      <g fill="currentColor" stroke="none">
+        <circle cx="7" cy="7.25" r="1.55"/>
+        <path d="M5.65 10H8.4v8.6H5.65zm4.65 0h2.62v1.18h.04a3.02 3.02 0 0 1 2.7-1.4c2.78 0 3.3 1.75 3.3 4.05v4.77h-2.74v-4.22c0-1.08-.02-2.45-1.54-2.45-1.54 0-1.65 1.2-1.65 2.38v4.29H10.3z"/>
+      </g>
+    </symbol>
     <symbol id="copy" viewBox="0 0 24 24">
       <rect x="8.25" y="8.25" width="12.5" height="12.5" rx="2.3"/>
       <path d="M4.7 15.5a2 2 0 0 1-1.45-1.95v-8a2.3 2.3 0 0 1 2.3-2.3h8a2 2 0 0 1 1.95 1.45"/>
@@ -228,6 +237,7 @@ summary:hover .title { color: var(--nav); }
         <p class="intro">I study engineering at <strong>Dartmouth College</strong> and mathematics at <strong>Bard College at Simon’s Rock</strong>. I’m developing a regional ocean model of East Antarctica’s Totten Ice Shelf.</p>
         <div class="actions">
           <a class="action" href="mailto:zhishan.lu.ug@dartmouth.edu"><svg aria-hidden="true"><use href="#mail"/></svg>Email me</a>
+          <a class="action linkedin" href="https://www.linkedin.com/in/zhishanlu0217" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
         </div>
       </section>
 
